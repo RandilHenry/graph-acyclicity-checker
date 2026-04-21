@@ -1,0 +1,9 @@
+# Compiled Java classes
+*.class
+out/
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.iws
+*.ipr
